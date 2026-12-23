@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peptide-digestion"
+version = "0.1.0"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+lint.select = [
+    "D",   # pydocstyle rules
+]
+line-length = 80
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
